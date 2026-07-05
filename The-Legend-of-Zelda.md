@@ -192,21 +192,40 @@ One of the first console games to feature a battery-backed save function, allowi
 
 # 🏰 Dungeons
 
-## Dungeon Overview
+## 🗝️ Dungeon Overview
 
-Describe the dungeons.
+The original **The Legend of Zelda** features **nine unique dungeons**, each hidden somewhere within the kingdom of **Hyrule**. Every dungeon presents increasingly difficult enemies, complex layouts, hidden passages and powerful bosses guarding the sacred fragments of the **Triforce of Wisdom**.
 
-| Dungeon | Boss | Reward |
-|---------|------|--------|
-| Level 1 | | |
-| Level 2 | | |
-| Level 3 | | |
-| Level 4 | | |
-| Level 5 | | |
-| Level 6 | | |
-| Level 7 | | |
-| Level 8 | | |
-| Level 9 | | |
+Unlike many later Zelda games, most dungeons can be completed in a flexible order, allowing players to explore the world freely and tackle challenges whenever they feel prepared. Each dungeon introduces new puzzles, secret rooms and valuable equipment that help Link progress through his adventure.
+
+The final dungeon, **Level 9: Death Mountain**, serves as Ganon's fortress and the ultimate challenge of the game.
+
+---
+
+## 🏰 Dungeon List
+
+| Dungeon | Boss | Main Item | Reward |
+|---------|------|-----------|--------|
+| 🟢 Level 1 - Eagle | Aquamentus | Bow | Triforce Fragment |
+| 🔵 Level 2 - Moon | Dodongo | Magical Boomerang | Triforce Fragment |
+| 🟣 Level 3 - Manji | Manhandla | Raft | Triforce Fragment |
+| 🔴 Level 4 - Snake | Gleeok (2 Heads) | Stepladder | Triforce Fragment |
+| 🟡 Level 5 - Lizard | Digdogger | Recorder | Triforce Fragment |
+| ⚪ Level 6 - Dragon | Gohma | Magic Rod | Triforce Fragment |
+| 🟠 Level 7 - Demon | Aquamentus & Dodongo | Red Candle | Triforce Fragment |
+| 🟤 Level 8 - Lion | Gleeok (4 Heads) | Magic Key | Triforce Fragment |
+| ⚫ Level 9 - Death Mountain | Ganon | Silver Arrow | Triforce of Power & Rescue Princess Zelda |
+
+---
+
+## ⭐ Dungeon Highlights
+
+- 🧩 Nine unique labyrinths spread across Hyrule.
+- 🗝️ Every dungeon contains hidden rooms and secret passages.
+- 👹 Each dungeon features memorable enemies and powerful bosses.
+- 🏹 Valuable items permanently expand Link's abilities.
+- 🧭 Exploration is rewarded with maps, compasses and hidden treasures.
+- 👑 Level 9 culminates in the legendary battle against Ganon.
 
 ---
 
