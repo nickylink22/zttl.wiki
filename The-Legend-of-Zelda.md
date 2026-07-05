@@ -522,4 +522,42 @@ Continue exploring the world of **The Legend of Zelda** through these related ar
 - 📅 [[The Legend of Zelda Timeline]]
 - 🎮 [[Zelda II: The Adventure of Link]]
 
+
+---
+
+# 🧭 Zelda Series Navigation
+
+| ⬅ Previous | 🎮 Current Game | Next ➡ |
+|------------|-----------------|---------|
+| *None* | **⭐ The Legend of Zelda (1986)** | [[Zelda II: The Adventure of Link]] ➡ |
+
+---
+
+## 📚 Main Series Progress
+
+| # | Game | Status |
+|:-:|------|:------:|
+| ⭐ | **The Legend of Zelda (1986)** | ✅ Current |
+| 2 | [[Zelda II: The Adventure of Link]] | ➡ |
+| 3 | [[The Legend of Zelda: A Link to the Past]] | ⏳ |
+| 4 | [[The Legend of Zelda: Link's Awakening]] | ⏳ |
+| 5 | [[The Legend of Zelda: Ocarina of Time]] | ⏳ |
+| 6 | [[The Legend of Zelda: Majora's Mask]] | ⏳ |
+| 7 | [[The Legend of Zelda: Oracle of Seasons]] | ⏳ |
+| 8 | [[The Legend of Zelda: Oracle of Ages]] | ⏳ |
+| 9 | [[The Legend of Zelda: Four Swords]] | ⏳ |
+| 10 | [[The Legend of Zelda: The Wind Waker]] | ⏳ |
+| 11 | [[The Legend of Zelda: Four Swords Adventures]] | ⏳ |
+| 12 | [[The Legend of Zelda: The Minish Cap]] | ⏳ |
+| 13 | [[The Legend of Zelda: Twilight Princess]] | ⏳ |
+| 14 | [[The Legend of Zelda: Phantom Hourglass]] | ⏳ |
+| 15 | [[The Legend of Zelda: Spirit Tracks]] | ⏳ |
+| 16 | [[The Legend of Zelda: Skyward Sword]] | ⏳ |
+| 17 | [[The Legend of Zelda: A Link Between Worlds]] | ⏳ |
+| 18 | [[The Legend of Zelda: Tri Force Heroes]] | ⏳ |
+| 19 | [[The Legend of Zelda: Breath of the Wild]] | ⏳ |
+| 20 | [[The Legend of Zelda: Tears of the Kingdom]] | ⏳ |
+
+> 📖 Continue your journey through every mainline Zelda adventure in release order.
+
 ---
