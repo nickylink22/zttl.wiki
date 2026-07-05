@@ -231,17 +231,32 @@ The final dungeon, **Level 9: Death Mountain**, serves as Ganon's fortress and t
 
 # 🗡️ Items
 
-## Main Equipment
+## ⚔️ Main Equipment
+
+Throughout his adventure, **Link** discovers a wide variety of weapons, tools and magical artifacts. Many of these items are essential for progressing through Hyrule, defeating powerful enemies and uncovering hidden secrets. While some equipment increases Link's combat abilities, others unlock entirely new areas of the world.
+
+Several of these items became iconic and would return in future Zelda games, making their first appearance in the original **The Legend of Zelda**.
 
 | Item | Description |
 |------|-------------|
-| 🗡️ | |
-| 🛡️ | |
-| 🏹 | |
-| 💣 | |
-| 🪃 | |
-| 🕯️ | |
-| 🪄 | |
+| 🗡️ **Sword** | Link's primary weapon. Upgraded from the Wooden Sword to the White Sword and finally the Magical Sword. |
+| 🛡️ **Shield** | Protects Link from enemy projectiles. Available in Small and Magical Shield variants. |
+| 🏹 **Bow & Arrows** | Fires arrows using Rupees as ammunition and is essential against certain enemies. |
+| 💣 **Bombs** | Destroy cracked walls, reveal hidden passages and damage powerful enemies. |
+| 🪃 **Boomerang** | Stuns enemies and retrieves distant items. Later upgraded to the Magical Boomerang. |
+| 🕯️ **Candle** | Produces fire to burn bushes, light dark rooms and reveal hidden entrances. |
+| ✨ **Magic Rod** | Fires magical projectiles and becomes even stronger when combined with the Book of Magic. |
+
+---
+
+## 🌟 Item Highlights
+
+- ⚔️ Three progressively stronger swords.
+- 🏹 Bow required to defeat certain bosses.
+- 💣 Bombs reveal many hidden caves and dungeon passages.
+- 🪃 Boomerangs stun enemies and collect pickups.
+- 🔥 Candle uncovers secret entrances hidden in the overworld.
+- ✨ Magical items greatly expand Link's abilities.
 
 ---
 
