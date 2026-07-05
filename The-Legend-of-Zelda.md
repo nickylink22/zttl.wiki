@@ -130,15 +130,6 @@ Nine underground labyrinths containing enemies, puzzles, items and bosses.
 
 Describe the world and its regions.
 
-### 📍 Major Locations
-
-- 🏰
-- 🌲
-- ⛰️
-- 🌊
-- 🏜️
-- 🕳️
-
 ---
 
 # ⚔️ Gameplay
