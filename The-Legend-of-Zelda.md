@@ -7,6 +7,22 @@ The game introduced a revolutionary non-linear world filled with hidden caves, d
 
 Nearly four decades later, *The Legend of Zelda* remains one of the most influential video games ever created and the foundation upon which the entire Zelda series was built.
 # Game Snapshot
+# Game Snapshot
+
+| 🎮 | The Legend of Zelda |
+|---|---|
+| 📅 Release | 21 February 1986 (Japan) |
+| 🖥 Platform | Nintendo Entertainment System (NES) |
+| 🏢 Developer | Nintendo R&D4 |
+| 📦 Publisher | Nintendo |
+| 🎼 Composer | Koji Kondo |
+| 🎮 Genre | Action-Adventure |
+| 👤 Players | 1 |
+| 💾 Save Feature | Battery Save |
+| 🏰 Setting | Kingdom of Hyrule |
+| 👑 Main Villain | Ganon |
+| 🗡 Hero | Link |
+| ⭐ Legacy | The first game in the legendary Zelda series. |
 
 # Game Information
 
