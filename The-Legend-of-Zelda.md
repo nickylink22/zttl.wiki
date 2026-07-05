@@ -134,18 +134,59 @@ Describe the world and its regions.
 
 # ⚔️ Gameplay
 
-## Core Gameplay
+## 🎮 Core Gameplay
 
-Describe the gameplay mechanics.
+**The Legend of Zelda** pioneered a style of gameplay that rewarded freedom, exploration and experimentation. Instead of guiding players along a fixed path, the game dropped them into the kingdom of **Hyrule** with very little instruction, encouraging them to uncover its secrets through curiosity and observation.
 
-### 🎮 Features
+Players control **Link** from a top-down perspective as they explore the overworld, discover hidden caves, battle monsters and conquer nine challenging dungeons. Progress depends on collecting stronger equipment, solving environmental puzzles and finding the eight fragments of the **Triforce of Wisdom**.
 
-- ⚔️ Combat
-- ❤️ Health System
-- 💣 Items
-- 🧩 Puzzles
-- 🗺️ Exploration
-- 💰 Rupees
+Combat takes place in real time using Link's sword and a wide variety of secondary weapons. Defeating enemies rewards players with **Rupees**, hearts, bombs, keys and other useful items. As Link grows stronger, previously inaccessible areas become easier to explore, rewarding players who revisit earlier locations.
+
+Unlike many games of its era, there is no strict order for completing much of the adventure. Players are free to choose their own route across Hyrule, creating a unique experience for every playthrough. Hidden passages, secret shops, burnable trees and bombable walls constantly reward careful exploration.
+
+The original Zelda also introduced one of the first **battery-backed save systems** on a home console, allowing players to save their progress without relying on passwords. This innovation greatly expanded the game's scope and encouraged long-term exploration.
+
+---
+
+## 🎮 Gameplay Features
+
+### ⚔️ Combat
+Real-time sword combat combined with secondary weapons such as bombs, arrows, candles, boomerangs and magical rods.
+
+### ❤️ Health System
+Link's health is represented by **Heart Containers**. Additional hearts can be discovered throughout Hyrule, increasing his maximum health.
+
+### 💣 Items
+A wide variety of tools and equipment allow Link to overcome obstacles, solve puzzles and defeat stronger enemies.
+
+### 🧩 Puzzles
+Many secrets require players to experiment with bombs, candles, hidden staircases and environmental clues.
+
+### 🗺️ Exploration
+The game encourages players to freely explore Hyrule, rewarding curiosity with hidden caves, upgrades, shops and optional secrets.
+
+### 💰 Rupees
+Rupees serve as the game's currency and can be spent on equipment, potions, arrows, keys and other useful items.
+
+### 🏰 Dungeons
+Nine unique dungeons feature increasingly difficult enemies, labyrinthine layouts, hidden rooms, puzzles and powerful bosses.
+
+### 💾 Save System
+One of the first console games to feature a battery-backed save function, allowing players to continue their adventure at any time.
+
+---
+
+## 🌟 Gameplay Highlights
+
+- 🌍 Open-world exploration from the very beginning.
+- ⚔️ Fast-paced real-time combat.
+- 🧩 Environmental puzzles and hidden secrets.
+- 🗝️ Progressive item-based exploration.
+- 🏰 Nine unique dungeons.
+- 💾 Revolutionary battery save system.
+- 💰 Rupee-based economy.
+- ❤️ Expandable health through Heart Containers.
+- 🎮 Multiple ways to approach the adventure.
 
 ---
 
