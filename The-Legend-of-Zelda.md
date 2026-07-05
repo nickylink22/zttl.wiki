@@ -357,15 +357,34 @@ Several bosses return in later dungeons with increased difficulty or additional 
 
 # 🎵 Music
 
-## Soundtrack
+## 🎼 Soundtrack
 
-Describe the soundtrack and composer.
+The soundtrack of **The Legend of Zelda** was composed by **Koji Kondo**, whose music helped define Nintendo's identity for decades to come. Despite the NES's technical limitations, the game featured memorable melodies that perfectly captured the feeling of adventure, mystery and discovery.
 
-### Memorable Tracks
+The overworld theme quickly became one of the most recognizable pieces of video game music ever composed. Combined with atmospheric dungeon themes and triumphant fanfares, the soundtrack gave Hyrule its unique identity and has been rearranged countless times throughout the Zelda series.
 
-- 🎼
-- 🎵
-- 🎺
+Unlike many games of its era, the music dynamically shifted between peaceful exploration, dangerous dungeons and intense boss encounters, enhancing the player's sense of immersion.
+
+---
+
+## 🎶 Memorable Tracks
+
+- 🌍 **Overworld Theme** – The iconic adventure theme recognized around the world.
+- 🏰 **Dungeon Theme** – A mysterious melody that creates tension inside labyrinths.
+- 👑 **Ganon Battle** – Fast-paced music for the final confrontation.
+- ✨ **Item Get Fanfare** – Played whenever Link obtains an important item.
+- ❤️ **Secret Found** – The famous tune heard after discovering hidden caves and secrets.
+- 🏆 **Ending Theme** – Celebrates Link's victory and the restoration of peace to Hyrule.
+
+---
+
+## 🌟 Musical Legacy
+
+- 🎼 Composed by **Koji Kondo**.
+- 🎮 One of the earliest iconic Nintendo soundtracks.
+- 🌍 The Overworld Theme is considered one of the greatest video game themes ever written.
+- 🎻 Frequently performed by orchestras at Zelda Symphony concerts.
+- 💚 Many melodies continue to appear in later Zelda games as musical references.
 
 ---
 
