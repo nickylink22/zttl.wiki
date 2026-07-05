@@ -9,6 +9,9 @@ Nearly four decades later, *The Legend of Zelda* remains one of the most influen
 
 # Game Snapshot
 
+
+# Game Information
+
 | 🎮 | The Legend of Zelda |
 |---|---|
 | 📅 Release | 21 February 1986 (Japan) |
@@ -23,8 +26,6 @@ Nearly four decades later, *The Legend of Zelda* remains one of the most influen
 | 👑 Main Villain | Ganon |
 | 🗡 Hero | Link |
 | ⭐ Legacy | The first game in the legendary Zelda series. |
-
-# Game Information
 
 # Introduction
 
