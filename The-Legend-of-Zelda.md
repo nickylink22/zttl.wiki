@@ -27,7 +27,7 @@ Nearly four decades later, *The Legend of Zelda* remains one of the most influen
 | 🗡 Hero | Link |
 | ⭐ Legacy | The first game in the legendary Zelda series. |
 
-# Introduction
+
 
 # 📖 Introduction
 
