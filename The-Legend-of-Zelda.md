@@ -57,3 +57,31 @@ Nearly four decades later, *The Legend of Zelda* remains one of the most influen
 # Gallery
 
 # Related Pages
+
+# Did You Know?
+
+# 💡 Did You Know?
+
+> ## 🎮 Fun Facts
+
+### 🌿 The Adventure Begins
+
+- ⭐ **The Legend of Zelda** was the very first game in the Zelda series, released on **21 February 1986** in Japan.
+
+- 🗺️ The game's open-world design encouraged players to explore without a fixed path, something that was revolutionary at the time.
+
+- 💾 It was one of the first NES games to include a **battery-backed save system**, allowing players to save their progress.
+
+- 👦 Series creator **Shigeru Miyamoto** has said the game was inspired by his childhood adventures exploring forests, caves and lakes near Kyoto.
+
+- ⚔️ The famous quote **"It's dangerous to go alone! Take this."** has become one of the most iconic lines in video game history.
+
+- 👑 Ganon appears for the very first time as the main antagonist of the Zelda franchise.
+
+- 🧩 Many hidden caves, secrets and dungeon entrances have no obvious clues, rewarding curious players who experiment and explore.
+
+- 🏆 The game has sold **more than 6.5 million copies** worldwide and is widely regarded as one of the greatest video games ever created.
+
+---
+
+> **"Every legend has a beginning... and this is where the adventure started."**
