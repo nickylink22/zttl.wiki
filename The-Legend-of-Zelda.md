@@ -6,20 +6,25 @@
 
 # 🎮 Game Information
 
-| 🎮 | Game Title |
+| 🎮 | The Legend of Zelda |
 |---|---|
-| 📅 Release | |
-| 🖥️ Platform | |
-| 🏢 Developer | |
-| 📦 Publisher | |
-| 🎼 Composer | |
-| 🎮 Genre | |
-| 👤 Players | |
-| 💾 Save Feature | |
-| 🌍 Setting | |
-| 👑 Main Villain | |
-| ⚔️ Hero | |
-| ⭐ Legacy | |
+| 📅 Release | 21 February 1986 (Japan)<br>22 August 1987 (North America)<br>15 November 1987 (Europe) |
+| 🖥️ Platform | Nintendo Entertainment System (NES) / Famicom Disk System |
+| 🏢 Developer | Nintendo R&D4 |
+| 📦 Publisher | Nintendo |
+| 🎼 Composer | Koji Kondo |
+| 🎮 Director | Shigeru Miyamoto, Takashi Tezuka |
+| 🎨 Producer | Shigeru Miyamoto |
+| ✍️ Designer | Shigeru Miyamoto, Takashi Tezuka |
+| 🎯 Genre | Action-Adventure |
+| 👤 Players | 1 |
+| 💾 Save Feature | Battery-backed Save System |
+| 🌍 Setting | Kingdom of Hyrule |
+| 👑 Main Villain | Ganon |
+| ⚔️ Hero | Link |
+| 👸 Princess | Princess Zelda |
+| 🧩 Main Objective | Recover the eight fragments of the Triforce of Wisdom, defeat Ganon and rescue Princess Zelda. |
+| ⭐ Legacy | The first game in the Zelda series and one of the most influential video games ever created. |
 
 ---
 
