@@ -1,8 +1,8 @@
-🌄 Hero Banner
+#🌄 Hero Banner
 
-🎮 Game Information
+#🎮 Game Information
 
-📖 Introduction
+#📖 Introduction
 
 📜 Story
 
