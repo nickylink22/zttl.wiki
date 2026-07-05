@@ -390,12 +390,49 @@ Unlike many games of its era, the music dynamically shifted between peaceful exp
 
 # 🛠️ Development
 
-## Behind the Scenes
+## 🔗 Behind the Scenes
 
-- 👨‍💻 Development
-- 🎨 Design
-- 💡 Inspiration
-- 📅 Release History
+The Legend of Zelda was developed by **Nintendo R&D4**, led by legendary game designer **Shigeru Miyamoto** alongside producer **Takashi Tezuka**. Development began in the mid-1980s with the goal of creating a game that rewarded curiosity instead of following a fixed path.
+
+Unlike most games of its era, players could freely explore Hyrule from the very beginning. This philosophy became one of the defining characteristics of the Zelda franchise and influenced countless adventure games that followed.
+
+---
+
+### 👨‍💻 Development
+
+- Nintendo R&D4 developed the game for the **Famicom Disk System**.
+- Directed by **Shigeru Miyamoto** and **Takashi Tezuka**.
+- Music composed by **Koji Kondo**.
+- One of Nintendo's first games to feature battery-backed save functionality.
+- Designed around freedom of exploration instead of linear progression.
+
+---
+
+### 🎨 Design
+
+- Hyrule was intentionally built as an interconnected world full of secrets.
+- Players were encouraged to experiment without constant guidance.
+- Dungeon layouts became increasingly complex throughout the adventure.
+- Every important item unlocked new possibilities for exploration.
+- The colorful fantasy style helped establish Zelda's unique identity.
+
+---
+
+### 💡 Inspiration
+
+Shigeru Miyamoto has often explained that **The Legend of Zelda** was inspired by his childhood adventures exploring forests, caves and lakes near Kyoto, Japan. He wanted players to experience the same excitement of discovering hidden places on their own.
+
+The Triforce, medieval castles, fantasy creatures and classic fairy tales all contributed to the game's timeless atmosphere.
+
+---
+
+### 📅 Release History
+
+- 🇯🇵 **21 February 1986** – Released for the Famicom Disk System in Japan.
+- 🇺🇸 **22 August 1987** – Released for the Nintendo Entertainment System in North America.
+- 🇪🇺 **15 November 1987** – Released across Europe.
+- ⭐ Became one of Nintendo's best-selling NES titles with more than **6.5 million copies** sold worldwide.
+- 👑 Established one of the most successful and influential franchises in video game history.
 
 ---
 
