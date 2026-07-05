@@ -484,23 +484,42 @@ The game also introduced legendary characters including **Link**, **Princess Zel
 
 # 🖼️ Gallery
 
-*(Images added later.)*
+The gallery below showcases official artwork, promotional material and memorable visuals from **The Legend of Zelda (1986)**. From the iconic gold box art to classic NES screenshots, these images capture the beginning of one of gaming's greatest adventures.
 
-- Hero Artwork
-- Official Box Art
-- Screenshots
-- Maps
-- Promotional Artwork
+---
+
+## 🖼️ Gallery Collection
+
+- 🎨 Hero Artwork
+- 📦 Official Box Art
+- 📸 Gameplay Screenshots
+- 🗺️ World & Dungeon Maps
+- 🖌️ Promotional Artwork
+- 📖 Original Manual Scans
+- 📰 Magazine Advertisements
+- 🎮 NES Title Screen
 
 ---
 
 # 🔗 Related Pages
 
-- [[Link]]
-- [[Princess Zelda]]
-- [[Ganon]]
-- [[Hyrule]]
-- [[Triforce]]
-- [[Nintendo]]
-- [[NES]]
-- [[Timeline]]
+Continue exploring the world of **The Legend of Zelda** through these related articles:
+
+- 🗡️ [[Link]]
+- 👑 [[Princess Zelda]]
+- 👵 [[Impa]]
+- 👹 [[Ganon]]
+- 🏰 [[Hyrule]]
+- ✨ [[Triforce]]
+- 🛡️ [[Master Sword]] *(future page)*
+- 🗺️ [[Overworld]]
+- 🏛️ [[Death Mountain]]
+- 💎 [[Rupees]]
+- 🧙 [[Old Man]]
+- 🎵 [[Koji Kondo]]
+- 🎮 [[Nintendo Entertainment System (NES)]]
+- 🏢 [[Nintendo]]
+- 📅 [[The Legend of Zelda Timeline]]
+- 🎮 [[Zelda II: The Adventure of Link]]
+
+---
