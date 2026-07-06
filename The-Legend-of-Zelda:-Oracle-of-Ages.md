@@ -308,3 +308,428 @@ Each new item unlocks additional areas, introduces fresh puzzle mechanics and ex
 - ⭐ Oracle of Ages features one of the smartest and most puzzle-oriented item systems in the entire Zelda franchise.
 
 ---
+
+# 👥 Characters
+
+## 🌟 Main Characters
+
+**The Legend of Zelda: Oracle of Ages** introduces a memorable cast of characters who inhabit the ancient kingdom of **Labrynna**. As Link journeys between the **Past** and the **Present**, he encounters wise guardians, courageous allies and powerful villains whose lives are intertwined across time.
+
+Unlike **Oracle of Seasons**, the people of Labrynna are deeply connected to the game's time-travel mechanics. Many characters appear in both eras, allowing Link to witness how history shapes their lives and the kingdom itself. When linked with **Oracle of Seasons**, the story expands further, revealing the true threat behind both adventures.
+
+| Character | Role |
+|-----------|------|
+| ⚔️ **Link** | The Hero chosen by the Triforce to restore the flow of time and rescue Nayru. |
+| 🎤 **Nayru** | The Oracle of Ages whose powers govern the passage of time throughout Labrynna. |
+| 👹 **Veran** | The Sorceress of Shadows who possesses Nayru and manipulates history for her own dark ambitions. |
+| 🌳 **Maku Tree** | The sacred guardian of Labrynna who guides Link during his quest. |
+| 👑 **Queen Ambi** | The ancient ruler of Labrynna whose obsession with the Black Tower is manipulated by Veran. |
+| 👧 **Ralph** | A brave swordsman determined to protect Nayru and uncover his true destiny. |
+| 🐻 **Ricky** | A boxing kangaroo who can become one of Link's loyal animal companions. |
+| 🐉 **Dimitri** | A friendly Dodongo who helps Link traverse rivers and waterfalls. |
+| ☁️ **Moosh** | A gentle winged bear capable of hovering across dangerous gaps. |
+| 🧙 **Twinrova** | The witches secretly orchestrating the events of both Oracle games, revealed in a Linked Game. |
+| 👑 **Ganon** | The King of Evil whose resurrection becomes the ultimate objective of Twinrova's plan in the Linked Adventure. |
+
+---
+
+## 🌟 Character Highlights
+
+- 🎤 **Nayru** embodies the sacred power of time itself.
+- 👹 **Veran** is one of the franchise's few villains who fights through possession and manipulation rather than brute strength.
+- 👑 **Queen Ambi** plays a central role in Labrynna's ancient history.
+- ⚔️ **Ralph** is one of the Oracle series' most important original characters.
+- 🌳 The **Maku Tree** connects Link to Labrynna's past and present.
+- 🐻 Link can travel with one of three unique animal companions.
+- 🔗 **Twinrova** unites Oracle of Ages and Oracle of Seasons into a single epic adventure.
+- ⭐ Oracle of Ages features one of the richest supporting casts in the handheld Zelda series, with characters whose stories span centuries.
+
+---
+
+# 👹 Enemies
+
+## ⚔️ Common Enemies
+
+**The Legend of Zelda: Oracle of Ages** features a diverse roster of enemies spread throughout the kingdoms of the **Past** and the **Present**. While many classic Zelda monsters return, Labrynna also introduces unique creatures that complement the game's focus on exploration, time travel and puzzle-solving.
+
+Compared to **Oracle of Seasons**, enemy encounters in Oracle of Ages place less emphasis on raw combat and more on strategic thinking. Many foes require clever use of Link's expanding inventory, while others appear only in specific eras, encouraging players to carefully observe how the world changes over time.
+
+From ancient spirits and underwater creatures to powerful knights guarding forgotten ruins, the enemies of Labrynna help create one of the most varied adventures in the handheld Zelda series.
+
+---
+
+## 👹 Common Enemies
+
+| Enemy | Description |
+|--------|-------------|
+| 🌿 **Octorok** | Rock-spitting creatures commonly found throughout Labrynna. |
+| 🦇 **Keese** | Flying bats that inhabit caves, dungeons and dark ruins. |
+| 🐗 **Moblin** | Pig-like warriors armed with swords, spears and bows. |
+| 🌱 **Deku Scrub** | Plant-like enemies that attack by firing Deku Nuts. |
+| 💀 **Stalfos** | Skeletal warriors guarding ancient tombs and temples. |
+| 🕷️ **Skulltula** | Giant spiders hiding within forests, caves and dungeons. |
+| 👻 **Like Like** | Worm-like creatures capable of swallowing Link's shield. |
+| 🟢 **Zol & Gel** | Slime enemies that split into smaller creatures when defeated. |
+| 👁️ **Beamos** | Rotating statues that fire powerful laser beams when Link approaches. |
+| 👻 **Ghini** | Ghostly spirits haunting the ruins and graveyards of Labrynna. |
+| 🪖 **Armos** | Ancient stone guardians that awaken to defend sacred locations. |
+| 🌊 **River Zora** | Aquatic enemies attacking Link from rivers and lakes. |
+
+---
+
+## 🌟 Enemy Highlights
+
+- ⏳ Several enemies appear differently between the **Past** and the **Present**.
+- 🧩 Combat often requires creative use of puzzle-solving items.
+- 👻 **Ghinis** reinforce Labrynna's mysterious and ancient atmosphere.
+- 🪖 **Armos** return as powerful guardians of forgotten ruins.
+- 🌊 Underwater enemies become more prominent after obtaining the **Mermaid Suit**.
+- 💀 Dungeons introduce increasingly difficult enemy combinations.
+- 🔗 Stronger enemy variants appear during a **Linked Game**.
+- ⭐ Oracle of Ages features one of the most varied and puzzle-oriented enemy rosters in the handheld Zelda series.
+
+---
+
+# 👑 Bosses
+
+## ⚔️ Dungeon Bosses
+
+**The Legend of Zelda: Oracle of Ages** features a memorable collection of bosses guarding the **Eight Essences of Time**. Unlike **Oracle of Seasons**, many of these encounters focus on observation, timing and clever use of newly acquired items rather than pure combat.
+
+Each boss represents another step toward restoring the timeline of **Labrynna**, culminating in an intense confrontation with **Veran, Sorceress of Shadows**. Players who continue into a **Linked Game** unlock an extended finale, ultimately facing the resurrected **Ganon**.
+
+---
+
+## 👑 Boss List
+
+| Dungeon | Boss |
+|---------|------|
+| 🌳 Spirit's Grave | 🎃 Pumpkin Head |
+| 🪽 Wing Dungeon | 🗿 Head Thwomp |
+| 🌙 Moonlit Grotto | 👻 Shadow Hag |
+| 💀 Skull Dungeon | 👻 Giant Ghini |
+| 👑 Crown Dungeon | ☁️ Smog |
+| 🧜 Mermaid's Cave | 🐙 Octogon |
+| 🌊 Jabu-Jabu's Belly | ⚡ Plasmarine |
+| 🏛️ Ancient Tomb | 🗿 Ramrock |
+| 🏰 Black Tower | 👹 Veran |
+| 🔗 Linked Game Finale | 🔥 Ganon |
+
+---
+
+## 🌟 Boss Highlights
+
+- 🎃 **Pumpkin Head** challenges players to expose its hidden weakness before attacking.
+- 🗿 **Head Thwomp** requires careful observation and precise timing to defeat.
+- 👻 **Shadow Hag** uses illusions and teleportation to confuse Link.
+- ☁️ **Smog** introduces a unique battle centered around puzzle-solving rather than direct combat.
+- 🐙 **Octogon** is one of the series' most memorable underwater boss encounters.
+- 🗿 **Ramrock** changes attack patterns throughout the battle, demanding mastery of multiple items.
+- 👹 **Veran** uses possession and transformation during the climactic final battle.
+- ⭐ Linking with **Oracle of Seasons** unlocks the Oracle saga's true ending, culminating in the resurrection and defeat of **Ganon**.
+
+---
+
+# 🎵 Music
+
+## 🎼 Soundtrack
+
+The soundtrack of **The Legend of Zelda: Oracle of Ages** was composed by **Minako Adachi** and **Kyopi** of Capcom's sound team. Despite the technical limitations of the **Game Boy Color**, the composers crafted a rich and atmospheric score that perfectly complements the mysterious world of **Labrynna** and its themes of time, history and discovery.
+
+Unlike the energetic tone of **Oracle of Seasons**, the music of Oracle of Ages embraces a more reflective and mysterious atmosphere. Peaceful town themes, haunting dungeon melodies and emotional character themes reinforce the feeling of exploring a kingdom divided between the **Past** and the **Present**.
+
+Music also enhances the game's central time-travel mechanic. As Link journeys between different eras, familiar locations often feature subtle musical variations, emphasizing the passage of centuries and the consequences of changing history. Combined with memorable dungeon themes and dramatic boss music, the soundtrack creates one of the most immersive audio experiences on the Game Boy Color.
+
+Today, the music of **Oracle of Ages** is celebrated as one of the finest handheld Zelda soundtracks, praised for its emotional depth, memorable melodies and remarkable use of the Game Boy Color's sound hardware.
+
+---
+
+## 🎶 Memorable Tracks
+
+- 🏙️ **Lynna City Theme** – A peaceful melody welcoming Link to the heart of Labrynna.
+- 🌳 **Maku Tree Theme** – A calm and mystical composition reflecting the wisdom of Labrynna's guardian.
+- 🌙 **Crescent Island Theme** – An adventurous tune accompanying one of Labrynna's most mysterious locations.
+- 🏰 **Dungeon Theme** – A tense melody highlighting the game's intricate puzzle-focused dungeons.
+- ⚔️ **Boss Battle Theme** – A dramatic composition accompanying Labrynna's challenging guardians.
+- 👹 **Veran Battle Theme** – Intense music fitting the final confrontation with the Sorceress of Shadows.
+- 🏛️ **Black Tower Theme** – A dark and foreboding track reflecting Veran's growing influence over history.
+- ✨ **Ending Theme** – A triumphant melody celebrating the restoration of time throughout Labrynna.
+
+---
+
+## 🌟 Musical Legacy
+
+- 🎼 Composed by **Minako Adachi** and **Kyopi**.
+- 🎮 One of the most acclaimed soundtracks on the **Game Boy Color**.
+- ⏳ Beautifully reinforces the themes of time travel and ancient history.
+- 🌍 Features memorable melodies that distinguish Labrynna from Holodrum.
+- 🎵 Demonstrates the impressive musical capabilities of the Game Boy Color hardware.
+- ⭐ Widely regarded as one of the most atmospheric and emotionally engaging handheld Zelda soundtracks ever created.
+
+---
+
+# 🛠️ Development
+
+## 🔗 Behind the Scenes
+
+**The Legend of Zelda: Oracle of Ages** was developed by **Flagship**, a Capcom-affiliated studio, in close collaboration with **Nintendo**. Released alongside **Oracle of Seasons** for the **Game Boy Color** in 2001, the two games were designed as complementary adventures that could be enjoyed independently or connected through an innovative password system.
+
+Directed by **Hidemaro Fujibayashi**, the development team wanted **Oracle of Ages** to contrast with its companion title by focusing on puzzle-solving, exploration and the manipulation of time rather than action-heavy combat. This vision led to the creation of the **Harp of Ages**, allowing players to travel between the **Past** and the **Present** while permanently altering the world through their actions.
+
+One of the game's greatest technical achievements was its interconnected overworld. Decisions made centuries in the past could transform entire regions in the present, creating one of the most sophisticated world designs ever seen on the Game Boy Color.
+
+---
+
+### 👨‍💻 Development
+
+- Developed by **Flagship** under Nintendo's supervision.
+- Published by **Nintendo**.
+- Directed by **Hidemaro Fujibayashi**.
+- Produced by **Shigeru Miyamoto** and **Takashi Tezuka**.
+- Developed simultaneously with **Oracle of Seasons** for the Game Boy Color.
+
+---
+
+### 🎨 Design
+
+- Built around the innovative **Harp of Ages** time-travel mechanic.
+- Focused heavily on puzzle-solving and environmental exploration.
+- Created two interconnected versions of **Labrynna** spanning the Past and the Present.
+- Shared the same engine and graphical assets as **Oracle of Seasons** while offering completely different gameplay.
+- Designed to reward observation, logical thinking and careful experimentation.
+
+---
+
+### 💡 Inspiration
+
+The development team wanted each Oracle title to offer a unique experience. While **Oracle of Seasons** emphasized action and environmental changes through the seasons, **Oracle of Ages** explored the consequences of altering history through time travel.
+
+The ability to connect both games using the **Password/Linked Game System** was one of the project's defining ideas, allowing players to experience a larger story that concluded with the Oracle series' true ending.
+
+---
+
+### 📅 Release History
+
+- 🇯🇵 **27 February 2001** – Released for the Game Boy Color in Japan.
+- 🇺🇸 **14 May 2001** – Released in North America.
+- 🇪🇺 **5 October 2001** – Released across Europe.
+- 🔗 Released simultaneously with **Oracle of Seasons** as a companion adventure.
+- 🎮 Introduced the innovative **Password/Linked Game System**.
+- ⭐ Today, **Oracle of Ages** is celebrated as one of the greatest puzzle-focused handheld Zelda games ever created and one of the finest titles on the Game Boy Color.
+
+---
+
+# 🏆 Legacy
+
+## 🔗 Impact
+
+**The Legend of Zelda: Oracle of Ages** is widely regarded as one of the most intelligent and inventive handheld games in the Zelda franchise. Released in **2001** for the **Game Boy Color**, it proved that a portable Zelda adventure could deliver deep storytelling, intricate puzzle design and a richly interconnected world that rivaled many console titles.
+
+The game's defining innovation, the **Harp of Ages**, introduced one of the series' most sophisticated **time-travel mechanics**. By allowing players to freely journey between the **Past** and the **Present**, Oracle of Ages transformed exploration into an evolving puzzle where actions performed centuries earlier permanently shaped the future. This design philosophy influenced later Zelda games and remains one of the franchise's most celebrated gameplay concepts.
+
+Another groundbreaking achievement was the **Password/Linked Game System**, which connected **Oracle of Ages** with **Oracle of Seasons**. Completing one adventure and continuing into the other unlocked exclusive story sequences, additional equipment, new characters and the Oracle saga's true ending. At the time, this was one of the most ambitious interconnected game systems ever created for a handheld console.
+
+Developed by **Flagship** in partnership with **Nintendo**, Oracle of Ages also played an important role in the career of **Hidemaro Fujibayashi**, who would later direct major Zelda titles including **Skyward Sword**, **Breath of the Wild** and **Tears of the Kingdom**.
+
+Today, **Oracle of Ages** is celebrated for its brilliant dungeon design, rewarding puzzles and timeless gameplay, earning its place among the greatest handheld Zelda adventures ever made.
+
+---
+
+## 🌟 Legacy Highlights
+
+- ⏳ Introduced one of Zelda's most innovative **Time Travel** systems.
+- 🧩 Frequently praised for featuring some of the smartest dungeon and puzzle design in the franchise.
+- 🔗 Pioneered the groundbreaking **Password/Linked Game System** alongside Oracle of Seasons.
+- 🌍 Created a deeply interconnected overworld where actions in the past reshape the present.
+- 🎮 Demonstrated that handheld Zelda games could offer console-quality depth and exploration.
+- 👨‍💻 Helped establish **Hidemaro Fujibayashi** as one of the franchise's most influential directors.
+- ⭐ Regularly ranked among the greatest **Game Boy Color** games ever released.
+- 👑 Remains one of the most beloved and critically acclaimed puzzle-focused entries in **The Legend of Zelda** series.
+
+> *"The choices of yesterday become the world of tomorrow."*
+
+---
+
+# 🖼️ Gallery
+
+The gallery below showcases official artwork, promotional material and memorable visuals from **The Legend of Zelda: Oracle of Ages (2001)**. From the original Game Boy Color box art and the ancient kingdom of Labrynna to official character illustrations and time-travel imagery, these visuals celebrate one of the most puzzle-driven adventures in Zelda history.
+
+---
+
+## 🖼️ Gallery Collection
+
+- 🌄 Hero Banner Artwork
+- 📦 Original Game Boy Color Box Art
+- 🖥️ Title Screen
+- 🗺️ Labrynna World Map
+- ⏳ Past & Present Comparison Maps
+- 🏰 Dungeon Maps
+- 📸 Gameplay Screenshots (Game Boy Color)
+- 👥 Character Artwork
+- 🎤 Nayru, Oracle of Ages Artwork
+- 👹 Veran Artwork
+- ⏳ Harp of Ages Artwork
+- 🐻 Animal Companion Artwork (Ricky, Dimitri & Moosh)
+- 📖 Original Instruction Manual
+- 📰 Magazine Advertisements
+- 🎨 Official Promotional Artwork
+- 🖌️ Concept Art
+
+---
+
+# 🔗 Related Pages
+
+Continue exploring the world of **The Legend of Zelda: Oracle of Ages** through these related articles:
+
+## 🎮 Games
+- [[The Legend of Zelda]]
+- [[Zelda II: The Adventure of Link]]
+- [[The Legend of Zelda: A Link to the Past]]
+- [[The Legend of Zelda: Link's Awakening]]
+- [[The Legend of Zelda: Ocarina of Time]]
+- [[The Legend of Zelda: Majora's Mask]]
+- [[The Legend of Zelda: Oracle of Seasons]]
+- [[The Legend of Zelda: Oracle of Ages]]
+
+---
+
+## 👥 Characters
+- [[Link]]
+- [[Nayru]]
+- [[Veran]]
+- [[Ralph]]
+- [[Queen Ambi]]
+- [[Maku Tree]]
+- [[Twinrova]]
+- [[Ganon]]
+- [[Ricky]]
+- [[Dimitri]]
+- [[Moosh]]
+
+---
+
+## 🌍 Locations
+- [[Labrynna]]
+- [[Lynna City]]
+- [[Maku Tree]]
+- [[Crescent Island]]
+- [[Rolling Ridge]]
+- [[Symmetry City]]
+- [[Zora Village]]
+- [[Black Tower]]
+- [[Deku Forest]]
+
+---
+
+## 🗡️ Items
+- [[Harp of Ages]]
+- [[Master Sword]]
+- [[Noble Sword]]
+- [[Switch Hook]]
+- [[Long Hook]]
+- [[Mermaid Suit]]
+- [[Cane of Somaria]]
+- [[Seed Shooter]]
+- [[Mystery Seeds]]
+
+---
+
+## 🏰 Dungeons
+- [[Spirit's Grave]]
+- [[Wing Dungeon]]
+- [[Moonlit Grotto]]
+- [[Skull Dungeon]]
+- [[Crown Dungeon]]
+- [[Mermaid's Cave]]
+- [[Jabu-Jabu's Belly]]
+- [[Ancient Tomb]]
+- [[Black Tower]]
+
+---
+
+## 👹 Enemies & Bosses
+- [[Pumpkin Head]]
+- [[Head Thwomp]]
+- [[Shadow Hag]]
+- [[Giant Ghini]]
+- [[Smog]]
+- [[Octogon]]
+- [[Plasmarine]]
+- [[Ramrock]]
+- [[Veran]]
+- [[Ganon]]
+
+---
+
+## 📖 Lore
+- [[Labrynna]]
+- [[Oracle of Ages]]
+- [[Nayru]]
+- [[Harp of Ages]]
+- [[Eight Essences of Time]]
+- [[Time Travel]]
+- [[Black Tower]]
+- [[Triforce]]
+- [[Linked Game]]
+- [[Twinrova]]
+
+---
+
+---
+
+# 🧭 Zelda Series Navigation
+
+## ⬅ Previous • Current • Next ➡
+
+| ⬅ Previous Game | 🎮 Current Game | Next Game ➡ |
+|-----------------|-----------------|-------------|
+| [[The Legend of Zelda: Oracle of Seasons]] | **⭐ The Legend of Zelda: Oracle of Ages** | [[The Legend of Zelda: Four Swords]] |
+
+---
+
+## 📚 Main Series Progress
+
+| # | Game | Status |
+|:-:|------|:------:|
+| 1 | [[The Legend of Zelda]] | ✅ Complete |
+| 2 | [[Zelda II: The Adventure of Link]] | ✅ Complete |
+| 3 | [[The Legend of Zelda: A Link to the Past]] | ✅ Complete |
+| 4 | [[The Legend of Zelda: Link's Awakening]] | ✅ Complete |
+| 5 | [[The Legend of Zelda: Ocarina of Time]] | ✅ Complete |
+| 6 | [[The Legend of Zelda: Majora's Mask]] | ✅ Complete |
+| 7 | [[The Legend of Zelda: Oracle of Seasons]] | ✅ Complete |
+| ⭐ 8 | **The Legend of Zelda: Oracle of Ages** | ✅ Current |
+| 9 | [[The Legend of Zelda: Four Swords]] | ➡ Next |
+| 10 | [[The Legend of Zelda: The Wind Waker]] | ⏳ |
+| 11 | [[The Legend of Zelda: Four Swords Adventures]] | ⏳ |
+| 12 | [[The Legend of Zelda: The Minish Cap]] | ⏳ |
+| 13 | [[The Legend of Zelda: Twilight Princess]] | ⏳ |
+| 14 | [[The Legend of Zelda: Phantom Hourglass]] | ⏳ |
+| 15 | [[The Legend of Zelda: Spirit Tracks]] | ⏳ |
+| 16 | [[The Legend of Zelda: Skyward Sword]] | ⏳ |
+| 17 | [[The Legend of Zelda: A Link Between Worlds]] | ⏳ |
+| 18 | [[The Legend of Zelda: Tri Force Heroes]] | ⏳ |
+| 19 | [[The Legend of Zelda: Breath of the Wild]] | ⏳ |
+| 20 | [[The Legend of Zelda: Tears of the Kingdom]] | ⏳ |
+
+---
+
+## 📊 Encyclopedia Progress
+
+| Category | Progress |
+|----------|----------|
+| 🎮 Main Games | **8 / 20 Complete** |
+| 👥 Characters | 🚧 Planned |
+| 🌍 Locations | 🚧 Planned |
+| 🏰 Dungeons & Temples | 🚧 Planned |
+| 🗡️ Items | 🚧 Planned |
+| 👹 Enemies | 🚧 Planned |
+| 👑 Bosses | 🚧 Planned |
+| 📖 Lore | 🚧 Planned |
+| 🎵 Music | 🚧 Planned |
+
+> 🌿 **ZTTL is an evolving encyclopedia dedicated to preserving the complete history, lore and legacy of The Legend of Zelda. Each completed article brings the project closer to becoming the definitive Zelda encyclopedia for fans, collectors and future generations of adventurers.**
+
+---
+
+
